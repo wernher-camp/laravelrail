@@ -19,12 +19,13 @@ Route::post('/movies', [MovieController::class, 'store'])->name('movies.store');
 //put modificar o actualizar un registro en la base de datos
 route::put('/movies/{id}', [MovieController::class, 'modificar']);
 
+//eliminar mediante delete
 route::delete('/movies/{id}', [MovieController::class, 'eliminar']);
 
 
 Route::get('/', function () {
     return view('welcome');
-    
+
 });
 
 
